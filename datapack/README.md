@@ -44,7 +44,7 @@ Minecraft servers can load datapacks directly from a folder — no ZIP archive i
 
 - [**1.21.11**](https://GitFolderDownloader.github.io/?=https://github.com/Zoriot/Awesome-BuildTheEarth/tree/main/datapack/1.21.11&name=height-datapack-1.21.11)
 
-- [**26.1–26.2**](https://GitFolderDownloader.github.io/?=https://github.com/Zoriot/Awesome-BuildTheEarth/tree/main/datapack/26.1-26.2&name=height-datapack-26.1-26.2)
+- [**26.1–26.4**](https://GitFolderDownloader.github.io/?=https://github.com/Zoriot/Awesome-BuildTheEarth/tree/main/datapack/26.1-26.4&name=height-datapack-26.1-26.4)
 
 ## Alternative: Maximum world height
 

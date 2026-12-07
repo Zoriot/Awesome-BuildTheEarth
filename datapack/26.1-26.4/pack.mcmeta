@@ -2,6 +2,6 @@
   "pack": {
     "description": "Datapack for TerraPlusMinus to expand the world to 2032",
     "min_format": [101, 1],
-    "max_format": [107, 1]
+    "max_format": [129, 0]
   }
 }
