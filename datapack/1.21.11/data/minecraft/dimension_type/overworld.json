@@ -1,10 +1,10 @@
 {
-  "ambient_light": 0.0,
+  "ambient_light": 0,
   "attributes": {
     "minecraft:audio/ambient_sounds": {
       "mood": {
         "block_search_extent": 8,
-        "offset": 2.0,
+        "offset": 2,
         "sound": "minecraft:ambient.cave",
         "tick_delay": 6000
       }
@@ -35,12 +35,12 @@
     "minecraft:visual/fog_color": "#c0d8ff",
     "minecraft:visual/sky_color": "#78a7ff"
   },
-  "coordinate_scale": 1.0,
+  "coordinate_scale": 1,
   "has_ceiling": false,
   "has_skylight": true,
   "height": 2096,
   "infiniburn": "#minecraft:infiniburn_overworld",
-  "logical_height": 2096,
+  "logical_height": 2032,
   "min_y": -64,
   "monster_spawn_block_light_limit": 0,
   "monster_spawn_light_level": {
